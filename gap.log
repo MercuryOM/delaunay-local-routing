@@ -1,0 +1,4 @@
+old b power -46/125
+stpbaqz ['spb', 'tbz', 'pbq', 'paq', 'paz', 'baq', 'baz'] cut ['spb', 'pbq', 'paq', 'baq', 'baz', 'tbz'] [('p', ['a', 'b', 'q', 's', 'z']), ('a', ['b', 'p', 'q', 'z'])]
+stpaqdz ['spq', 'sqd', 'tdz', 'paq', 'paz', 'aqd', 'adz'] cut ['spq', 'paq', 'aqd', 'adz', 'tdz'] [('p', ['a', 'q', 's', 'z']), ('a', ['d', 'p', 'q', 'z'])]
+PASS
