@@ -1,0 +1,39 @@
+prefix_entries 25127880 threads 4
+block 34 elapsed 11.621
+block 35 elapsed 11.816
+block 32 elapsed 11.955
+block 33 elapsed 11.963
+block 36 elapsed 22.337
+block 37 elapsed 22.677
+block 38 elapsed 22.826
+block 39 elapsed 22.885
+block 40 elapsed 33.413
+block 41 elapsed 33.766
+block 42 elapsed 33.921
+block 43 elapsed 33.989
+block 46 elapsed 46.464
+block 45 elapsed 46.573
+block 44 elapsed 46.604
+block 47 elapsed 49.378
+block 48 elapsed 60.916
+block 50 elapsed 62.476
+block 49 elapsed 62.651
+block 51 elapsed 68.652
+block 52 elapsed 75.204
+block 54 elapsed 77.001
+block 53 elapsed 77.333
+block 55 elapsed 83.946
+block 56 elapsed 86.906
+block 57 elapsed 88.43
+block 58 elapsed 88.555
+block 59 elapsed 94.993
+block 60 elapsed 98.047
+block 61 elapsed 99.445
+block 62 elapsed 99.554
+block 63 elapsed 105.655
+graphs 262144 sites 134737436 range 466 590 max_degree 52
+faces 265217660 interior 395960028 hull 3732924 support_tests 1926136052
+confirmed 237897097 unconfirmed 6449895 choices 1410821984 capped 0
+root 1139024031630848435 degree 8 neighbors 2 3 4 5 6 9 10 11
+leaf 60480 commitments 18 hops 98 alternatives 449 min_gap 846 sum 1139024031630848435
+PASS elapsed 105.658

@@ -1,0 +1,45 @@
+prefix_entries 25127880 threads 4
+block 34 elapsed 12.118
+block 32 elapsed 12.121
+block 33 elapsed 12.124
+block 35 elapsed 12.195
+block 38 elapsed 22.954
+block 37 elapsed 23.06
+block 36 elapsed 23.157
+block 39 elapsed 23.205
+block 40 elapsed 34.555
+block 41 elapsed 34.942
+block 42 elapsed 35.031
+block 43 elapsed 35.258
+block 44 elapsed 45.626
+block 45 elapsed 46.134
+block 46 elapsed 46.36
+block 47 elapsed 46.463
+block 48 elapsed 57.048
+block 49 elapsed 57.741
+block 50 elapsed 58.002
+block 51 elapsed 58.215
+block 52 elapsed 68.984
+block 53 elapsed 69.684
+block 54 elapsed 70.028
+block 55 elapsed 70.276
+block 56 elapsed 80.371
+block 57 elapsed 81.123
+block 58 elapsed 81.449
+block 59 elapsed 81.781
+block 60 elapsed 91.959
+block 61 elapsed 92.802
+block 62 elapsed 93.102
+block 63 elapsed 93.562
+graphs 262144 sites 134737436 range 466 590 max_degree 52
+faces 265217660 interior 395960028 hull 3732924 support_tests 1926136052
+confirmed 237897097 unconfirmed 6449895 choices 1410821984 capped 0
+root 1139024031630848435 degree 8 neighbors 2 3 4 5 6 9 10 11
+leaf 60480 commitments 18 hops 98 alternatives 449 min_gap 846 sum 1139024031630848435
+PASS elapsed 93.565
+competition k 1350000000 online 1129855669141801385 U 827762448170403734 signed margin / scale 1.23764e+16
+competition k 1364951589 online 1129855669141801385 U 827762448170403734 signed margin / scale 1.97079e+08
+PASS strict competitive lower bound 1364951589/1000000000
+construct graphs 262144 hops 16416182 longest 120 table_size 5988598 conflicts 69476 other_max 1137774197753489373 leaf 257088 gap 1249833877359062
+replay graphs 262144 hops 16416182 longest 120 table_size 5988598 conflicts 0 other_max 1137774197753489373 leaf 257088 gap 1249833877359062
+PASS finite memoryless table, normalized by common exact Q distance

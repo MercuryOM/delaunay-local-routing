@@ -1,0 +1,26 @@
+target 591097451092377/281474976710656 initial 20497 minimum slack 30255091187133
+scheduled x strip 19, t=1.79836e+09
+scheduled x strip 18, t=1.79836e+09
+scheduled x strip 17, t=1.79836e+09
+scheduled x strip 16, t=1.79836e+09
+scheduled x strip 15, t=1.79836e+09
+scheduled x strip 14, t=1.79836e+09
+scheduled x strip 13, t=1.79836e+09
+scheduled x strip 12, t=1.79836e+09
+scheduled x strip 11, t=1.79836e+09
+scheduled x strip 10, t=1.79836e+09
+scheduled x strip 9, t=1.79836e+09
+scheduled x strip 8, t=1.79836e+09
+scheduled x strip 7, t=1.79836e+09
+scheduled x strip 6, t=1.79836e+09
+scheduled x strip 5, t=1.79836e+09
+scheduled x strip 4, t=1.79836e+09
+scheduled x strip 3, t=1.79836e+09
+scheduled x strip 2, t=1.79836e+09
+scheduled x strip 1, t=1.79836e+09
+scheduled x strip 0, t=1.79836e+09
+layer tests (including parent attempts), successful right, direct left, trial left
+0 96822215 96822198 90064439 1565691
+1 116454056 116450098 93529170 509051
+2 119721944 119712633 0 116585858
+PASS 7040 roots 122371932 nodes 91780709 leaves 2624 outside 11 max depth

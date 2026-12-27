@@ -1,3 +1,15 @@
+# One-hop Delaunay routing with two distance benchmarks
+
+**MercuryOM · Research candidate · Not peer reviewed**
+
+For deterministic one-hop routing with the source visible, the proposed direct-distance ratio is strictly between 1.97589172737178214925 and 2.099. The graph-distance ratio is strictly between 1.63275625219291741072 and 2.099. The lower bounds allow history and the upper rule is stateless. The two finite lists do not determine either global optimum. Internal review supports these bounds; the rational comparison budget now uses the second-rightmost crossed face. Run python -B assemble.py inside review6 before replay.ps1. This reconstructs family.bin from seven parts and checks the original digest. See the included notes for full replay requirements.
+
+[Proof notes and supporting materials](review6/) in Chinese. References to earlier internal experiments may point outside this snapshot. No priority claim. AI systems contributed substantially to discovery, proofs, code, drafting and checks. Original work © MercuryOM. All rights reserved.
+
+---
+
+## Earlier work
+
 # One-hop routing on Euclidean Delaunay triangulations
 
 MercuryOM · Computer-assisted research manuscript · December 2026
