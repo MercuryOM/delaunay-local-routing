@@ -1,5 +1,20 @@
 # One-hop Delaunay routing with two distance benchmarks
 
+**MercuryOM · v0.7-preprint · Research preprint material, not peer reviewed**
+
+We study deterministic one-hop routing under two benchmarks. The worst-case lower bounds exceed 1.97589 relative to direct distance and 1.64122 relative to graph distance. The finite-list optima are distinct from the general bounds. The upper bound is below 2.099 under the stated model. [Download verification.zip](https://github.com/MercuryOM/delaunay-local-routing/releases/download/v0.7-preprint/verification.zip) and retain its filename.
+
+- H · [English paper](preprints/v0.7-preprint/routing.pdf) · [Source and reproducibility files](preprints/v0.7-preprint/source.zip)
+- [SHA-256 checksums](preprints/v0.7-preprint/SHA256SUMS.txt)
+
+AI systems contributed to mathematical exploration, implementation, drafting and internal checks. All rights reserved for original work.
+
+---
+
+## Earlier materials and version history
+
+### One-hop Delaunay routing with two distance benchmarks
+
 **MercuryOM · Research candidate · Not peer reviewed**
 
 For deterministic one-hop routing with the source visible, the proposed direct-distance ratio is strictly between 1.97589172737178214925 and 2.099. The graph-distance ratio is strictly between 1.63275625219291741072 and 2.099. The lower bounds allow history and the upper rule is stateless. The two finite lists do not determine either global optimum. Internal review supports these bounds; the rational comparison budget now uses the second-rightmost crossed face. Run python -B assemble.py inside review6 before replay.ps1. This reconstructs family.bin from seven parts and checks the original digest. See the included notes for full replay requirements.
